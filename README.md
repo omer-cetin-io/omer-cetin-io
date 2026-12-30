@@ -1,16 +1,23 @@
-## Hi there 👋
+# Ömer Çetin
 
-<!--
-**omer-cetin-io/omer-cetin-io** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technology leader and systems strategist with an enduring curiosity for the inner logic of complex systems. Develops and evaluates industrial digital twins and multi-agent AI, from hands-on development to management. Founder of Zetinar Technologies, co-founder of IoTinX, PhD candidate.
 
-Here are some ideas to get you started:
+## Focus areas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Industrial digital twins:** system models combined with live sensor data and signal processing
+
+**Multi-agent AI:** agent architectures and LLM orchestration with LangGraph, LangChain, Google ADK and the A2A protocol
+
+**RAG and semantic search:** Qdrant and pgvector
+
+**Data and ML engineering:** end-to-end pipelines, model training, deployment and monitoring
+
+**Systems engineering:** requirements, architecture, integration and verification
+
+## Links
+
+LinkedIn: https://www.linkedin.com/in/omer-cetin/
+
+ORCID: https://orcid.org/0000-0001-9852-1485
+
+Google Scholar: https://scholar.google.com/citations?user=CTLu0SwAAAAJ
