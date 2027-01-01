@@ -1,6 +1,6 @@
 # Ömer Çetin
 
-Technology leader and systems strategist with an enduring curiosity for the inner logic of complex systems. Develops and evaluates industrial digital twins and multi-agent AI, from hands-on development to management. Founder of Zetinar Technologies, co-founder of IoTinX, PhD candidate.
+Technology leader and systems strategist with an enduring curiosity for the inner logic of complex systems. Develops and evaluates industrial digital twins and multi-agent AI, from hands-on development to management. Founder of Zetinar Technologies, co-founder of Iotinx Solutions, PhD candidate.
 
 ## Focus areas
 
